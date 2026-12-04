@@ -1,0 +1,196 @@
+@font-face{font-family:"Lora";src:url(../fonts/lora.woff) format("woff");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url(../fonts/lora-italic.woff) format("woff");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(../fonts/montserrat.woff) format("woff");font-weight:300 700;font-style:normal;font-display:swap}
+
+:root{
+  --navy:#16203a;      /* салфетки на банкетных столах */
+  --navy-2:#1f2c4d;
+  --gold:#c6a46a;      /* шампань из логотипа */
+  --gold-hi:#e3c891;
+  --linen:#fbf9f5;     /* скатерть */
+  --pearl:#ece6da;
+  --ink:#232634;
+  --muted:#5f6272;
+  --serif:"Lora",Georgia,serif;
+  --sans:"Montserrat",system-ui,sans-serif;
+  --r:4px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--linen) url(../images/art/damask.svg) 0 0/132px;color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+.h2{font:500 clamp(30px,4.2vw,50px)/1.12 var(--serif);letter-spacing:-.01em;margin:0 0 14px;max-width:22ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:52ch;margin:0 0 40px}
+h3{font:600 22px/1.25 var(--serif);margin:0 0 8px}
+.todo{background:#fff1c2;color:#6b5100;font:500 13px/1.4 var(--sans);padding:1px 6px;border-radius:3px;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font:600 15px/1 var(--sans);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.btn--gold{background:var(--gold);color:var(--navy)}
+.btn--gold:hover{background:var(--gold-hi)}
+.btn--line{border:1px solid currentColor;color:inherit}
+.btn--line:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Шапка */
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:32px;height:64px;padding:0 24px;color:var(--linen);background:linear-gradient(rgba(22,32,58,.55),rgba(22,32,58,0));transition:background .3s,box-shadow .3s}
+.top.is-solid{background:rgba(22,32,58,.96);box-shadow:0 1px 0 rgba(198,164,106,.25)}
+.top__logo{font:italic 600 28px/1 var(--serif);color:var(--gold);text-decoration:none}
+.top__nav{display:flex;gap:26px;margin-left:auto}
+.top__nav a{text-decoration:none;font-size:14px;font-weight:500;opacity:.85}
+.top__nav a:hover{opacity:1;color:var(--gold-hi)}
+.top__phone{font-weight:600;font-size:15px;text-decoration:none;color:var(--gold-hi)}
+
+/* Первый экран */
+.hero{background:var(--navy) url(../images/art/damask-dark.svg) 0 0/132px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:100vh;background:var(--navy);color:var(--linen)}
+.hero__text{display:flex;flex-direction:column;justify-content:center;padding:120px 56px 72px max(24px,calc((100vw - 1180px)/2 + 24px))}
+.hero__kicker{margin:0 0 8px;color:var(--gold-hi);font-weight:500;font-size:16px}
+.hero__title{position:relative;margin:0 0 28px;line-height:1}
+.hero__word{display:block;font:italic 500 clamp(96px,14vw,196px)/.95 var(--serif);color:var(--linen);letter-spacing:-.02em;position:relative;z-index:1}
+.hero__curve{position:absolute;left:-2%;bottom:-18%;width:104%;height:62%;overflow:visible}
+.hero__curve path{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.8s .3s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero__lead{max-width:44ch;margin:0 0 34px;color:#d9dbe4;font-size:18px}
+.hero__actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero__rating{margin:34px 0 0;font-size:14px;color:#aab0c2}
+.hero__rating::before{content:"★★★★★";color:var(--gold);letter-spacing:2px;margin-right:10px}
+.hero__photo{margin:0;position:relative;overflow:hidden}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0,rgba(22,32,58,0) 22%)}
+
+/* Поводы */
+.povody{padding:120px 0}
+.povody__grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.povody__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--pearl)}
+.povody__list li{border-bottom:1px solid var(--pearl)}
+.povody__list button{all:unset;box-sizing:border-box;display:block;width:100%;padding:18px 0 18px 0;cursor:pointer;transition:padding .25s}
+.povody__list span{display:block;font:500 clamp(22px,2.4vw,30px)/1.2 var(--serif);color:var(--ink);transition:color .2s}
+.povody__list small{display:block;margin-top:4px;color:var(--muted);font-size:14.5px}
+.povody__list button:hover span,.povody__list button[aria-pressed=true] span{color:#8a6a2f}
+.povody__list button[aria-pressed=true]{padding-left:18px;box-shadow:inset 3px 0 0 var(--gold)}
+.povody__list button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.povody__photo{position:sticky;top:96px;margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r);background:var(--pearl)}
+.povody__photo img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.povody__photo img.is-out{opacity:0}
+
+/* Залы */
+.zaly{padding:0 0 120px}
+.zaly__row{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}
+.zal{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.zal>img{width:100%;flex:1;min-height:280px;object-fit:cover}
+.zal__body{padding:26px 28px 30px}
+.zal__body p{margin:0 0 10px;color:var(--muted)}
+.zal__meta{font-weight:600;color:var(--ink)!important}
+
+/* Кухня */
+.kuhnya{padding:110px 0 120px;background:var(--pearl) url(../images/art/damask.svg) 0 0/132px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(24px,calc((100vw - 1180px)/2 + 24px)) 20px;scroll-padding-inline:max(24px,calc((100vw - 1180px)/2 + 24px));scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.strip img{flex:0 0 auto;width:clamp(270px,32vw,440px);aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);scroll-snap-align:start}
+.strip:focus-visible{outline-offset:-2px}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px}
+.extra__item{border-top:2px solid var(--gold);padding-top:22px}
+.extra__item p{margin:0 0 12px;color:var(--muted)}
+.extra__tel{color:var(--ink)!important;font-weight:500}
+.extra__tel a{text-decoration-color:var(--gold);text-underline-offset:3px}
+
+/* Сауна */
+.sauna{background:var(--navy) url(../images/art/damask-dark.svg) 0 0/132px;color:var(--linen);padding:120px 0}
+.sauna__grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.sauna__text p{color:#d3d6e0;max-width:44ch}
+.sauna__offer{color:var(--gold-hi)!important;font:italic 500 22px/1.35 var(--serif);margin:26px 0 30px}
+.sauna__tel{font-size:14px;color:#aab0c2!important;margin-top:16px}
+.sauna__photos{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:14px;height:560px}
+.sauna__photos img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:var(--r)}
+.s1{grid-row:1/3}
+
+/* Дорога */
+.road{padding:110px 0}
+.road__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.road__list li{padding-top:20px;border-top:1px solid var(--gold)}
+.road__list p{margin:0;color:var(--muted)}
+
+/* Контакты */
+.kontakty{padding:0 0 120px}
+.kontakty__grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:stretch}
+.kontakty__phone{display:inline-block;font:500 clamp(32px,4vw,46px)/1.1 var(--serif);color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold);margin-bottom:34px}
+.kontakty__dl{margin:0 0 30px}
+.kontakty__dl div{padding:12px 0;border-bottom:1px solid var(--pearl)}
+.kontakty__dl dt{font-size:13px;color:var(--muted);font-weight:500}
+.kontakty__dl dd{margin:2px 0 0}
+.kontakty__social .btn{color:var(--navy)}
+.kontakty__map{min-height:420px;border-radius:var(--r);overflow:hidden;background:var(--pearl)}
+.kontakty__map iframe{width:100%;height:100%;min-height:420px;border:0}
+
+/* Подвал */
+.foot{background:var(--navy) url(../images/art/damask-dark.svg) 0 0/132px;color:#aab0c2;padding:40px 0 48px;font-size:14px}
+.foot__row{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.foot__row p{margin:0;flex:1}
+.foot__logo{font:italic 600 30px/1 var(--serif);color:var(--gold)}
+.foot a{color:var(--gold-hi);text-decoration:none;font-weight:600}
+
+/* Рисунки */
+.povody .wrap,.zaly .wrap,.kuhnya>.wrap:first-child,.road .wrap{position:relative}
+.art{pointer-events:none;user-select:none}
+.art--candle{position:absolute;right:40px;top:-80px;height:300px}
+.povody__grid{position:relative}
+.art--sprig{display:block;width:200px;margin:-18px 0 34px;opacity:.9}
+.art--chandelier{position:absolute;right:40px;top:-130px;height:250px}
+.zaly{padding-top:40px}
+.art--cloche{position:absolute;right:40px;bottom:-14px;height:210px}
+.art--icon{display:block;height:46px;width:auto;margin:0 0 14px}
+.extra__item .art--icon{height:52px}
+.art--meta{height:22px;width:auto;display:inline-block;vertical-align:-5px;margin-right:8px}
+.art--venik{display:block;height:190px;margin:34px 0 0 -8px;opacity:.75}
+.art--road{position:absolute;right:24px;top:-50px;height:230px}
+.art--glasses{display:block;height:180px;margin:44px 0 0}
+.art--footsprig{height:26px;opacity:.6}
+.sauna__photos{position:relative}
+.zal__body{position:relative}
+.callbar{display:none}
+
+/* Планшет и телефон */
+@media (max-width:980px){
+  .top__nav{display:none}
+  .top__logo{transition:opacity .3s}
+  .top:not(.is-solid) .top__logo{opacity:0}
+  .top__phone{margin-left:auto}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero__photo{order:-1;height:56vh;min-height:340px}
+  .hero__photo::after{background:linear-gradient(0deg,var(--navy) 0,rgba(22,32,58,0) 45%)}
+  .hero__text{padding:8px 24px 64px;margin-top:-90px;position:relative;z-index:2}
+  .povody__grid,.zaly__row,.extra,.sauna__grid,.kontakty__grid{grid-template-columns:1fr}
+  .povody__photo{display:none}
+  .art--candle,.art--chandelier,.art--cloche,.art--road{position:static;display:block;margin:0 auto 24px}
+  .art--candle{height:170px}
+  .art--chandelier{height:140px;margin-top:-10px}
+  .art--cloche{height:110px;margin-top:-20px}
+  .art--road{height:130px;margin-left:0}
+  .art--venik{height:140px}
+  .art--glasses{height:110px}
+  .art--footsprig{display:none}
+  .sauna__photos{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .s1{grid-row:auto;grid-column:1/3;aspect-ratio:4/3}
+  .s2,.s3{aspect-ratio:1}
+  .road__list{grid-template-columns:1fr;gap:24px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .top{padding:0 18px;height:58px}
+  .top__phone{display:none}
+  .wrap{padding:0 18px}
+  .povody,.kuhnya,.sauna,.road{padding:80px 0}
+  .zaly,.kontakty{padding-bottom:80px}
+  .hero__text{padding:8px 18px 56px}
+  .hero__actions .btn{width:100%}
+  .extra{gap:40px;margin-top:56px}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;height:56px;align-items:center;justify-content:center;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(22,32,58,.35);transform:translateY(90px);transition:transform .3s}
+  .callbar.is-on{transform:none}
+  .foot{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero__curve path{animation:none;stroke-dashoffset:0}
+  *{transition:none!important}
+}

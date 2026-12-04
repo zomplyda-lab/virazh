@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кафе-ресторан «Вираж» — банкеты, свадьбы и юбилеи в Миасском</title>
+<meta name="description" content="Кафе-ресторан «Вираж» в Миасском: два банкетных зала, свадьбы, юбилеи, корпоративы, детские праздники, поминальные обеды, пироги на заказ, кейтеринг, сауна с бассейном. Телефон +7 904 931-96-86.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Кафе-ресторан «Вираж» — праздники в Миасском">
+<meta property="og:description" content="Два банкетных зала, домашняя кухня, пироги на заказ, сауна с бассейном. Бронирование: +7 904 931-96-86.">
+<meta property="og:image" content="images/og.jpg">
+<meta name="theme-color" content="#16203a">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/lora-italic.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="top__logo" href="#top" aria-label="Вираж — наверх">Вираж</a>
+  <nav class="top__nav" aria-label="Разделы">
+    <a href="#povody">Праздники</a>
+    <a href="#zaly">Залы</a>
+    <a href="#kuhnya">Кухня</a>
+    <a href="#sauna">Сауна</a>
+    <a href="#kontakty">Контакты</a>
+  </nav>
+  <a class="top__phone" href="tel:+79049319686">+7 904 931-96-86</a>
+</header>
+
+<main>
+
+<!-- Первый экран -->
+<section class="hero">
+  <div class="hero__text">
+    <p class="hero__kicker">Кафе-ресторан в Миасском</p>
+    <h1 class="hero__title">
+      <span class="hero__word">Вираж</span>
+      <svg class="hero__curve" viewBox="0 0 600 140" aria-hidden="true" preserveAspectRatio="none">
+        <path d="M4 118 C 140 120, 220 30, 330 34 S 520 110, 596 18" />
+      </svg>
+    </h1>
+    <p class="hero__lead">Свадьбы, юбилеи, корпоративы и семейные праздники в уютном зале с домашней кухней. Накроем стол, украсим зал и позаботимся о гостях — вам останется только праздновать.</p>
+    <div class="hero__actions">
+      <a class="btn btn--gold" href="tel:+79049319686">Позвонить и забронировать</a>
+      <a class="btn btn--line" href="#povody">Выбрать праздник</a>
+    </div>
+    <p class="hero__rating">Оценка 5,0 у гостей во ВКонтакте</p>
+  </div>
+  <figure class="hero__photo">
+    <img src="images/table-23-1600.webp" srcset="images/table-23-800.webp 800w, images/table-23-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 48vw" alt="Праздничная сервировка в зале «Виража»: свечи, цветы и синие салфетки" fetchpriority="high">
+  </figure>
+</section>
+
+<!-- Поводы -->
+<section class="povody" id="povody">
+  <div class="wrap">
+    <img class="art art--candle" src="images/art/candle.svg" alt="" aria-hidden="true">
+    <h2 class="h2">Какой у вас праздник?</h2>
+    <p class="sub">Возьмём на себя меню, сервировку и оформление зала под любой повод.</p>
+    <img class="art art--sprig" src="images/art/sprig.svg" alt="" aria-hidden="true">
+    <div class="povody__grid">
+      <ul class="povody__list" role="list">
+        <li><button type="button" data-img="hall-04" aria-pressed="true"><span>Свадьба</span><small>Президиум, цветы и арка, банкет на весь вечер</small></button></li>
+        <li><button type="button" data-img="feast-29"><span>Юбилей и день рождения</span><small>Богатый стол и тёплая домашняя атмосфера</small></button></li>
+        <li><button type="button" data-img="feast-24"><span>Корпоратив</span><small>В том числе новогодний — даты бронируются заранее</small></button></li>
+        <li><button type="button" data-img="hall-06"><span>Выпускной</span><small>Банкет для класса и родителей</small></button></li>
+        <li><button type="button" data-img="hall-10"><span>Детский праздник</span><small>Детское меню, игры и весёлая атмосфера</small></button></li>
+        <li><button type="button" data-img="hall-03"><span>Деловой обед</span><small>Тихо и спокойно, для компании из 2–4 человек</small></button></li>
+        <li><button type="button" data-img="table-20"><span>Поминальный обед</span><small>Отдельный зал, бережное обслуживание, организация под ключ</small></button></li>
+      </ul>
+      <figure class="povody__photo">
+        <img id="povodImg" src="images/hall-04-1600.webp" alt="Зал «Виража», оформленный для свадьбы" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Залы -->
+<section class="zaly" id="zaly">
+  <div class="wrap">
+    <img class="art art--chandelier" src="images/art/chandelier.svg" alt="" aria-hidden="true">
+    <h2 class="h2">Два зала — для большого праздника и для своих</h2>
+    <div class="zaly__row">
+      <article class="zal zal--big">
+        <img src="images/hall-15-1600.webp" srcset="images/hall-15-800.webp 800w, images/hall-15-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Большой банкетный зал «Виража»" loading="lazy">
+        <div class="zal__body">
+          <h3>Банкетный зал</h3>
+          <p>Для свадеб, юбилеев, выпускных и корпоративов. Светлый зал, белые скатерти, нарядные стулья и оформление под ваш праздник.</p>
+          <p class="zal__meta"><img class="art art--meta" src="images/art/i-guests.svg" alt="" aria-hidden="true">Вместимость: <span class="todo">[уточнить у клиента]</span></p>
+        </div>
+      </article>
+      <article class="zal zal--small">
+        <img src="images/hall-18-800.webp" alt="Малый банкетный зал «Виража»" loading="lazy">
+        <div class="zal__body">
+          <h3>Малый зал</h3>
+          <p>Для семейного ужина, деловой встречи или поминального обеда — камерно и без посторонних.</p>
+          <p class="zal__meta"><img class="art art--meta" src="images/art/i-guests.svg" alt="" aria-hidden="true">До 10–12 гостей</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Кухня -->
+<section class="kuhnya" id="kuhnya">
+  <div class="wrap">
+    <img class="art art--cloche" src="images/art/cloche.svg" alt="" aria-hidden="true">
+    <h2 class="h2">Кухня, за которую не стыдно перед гостями</h2>
+    <p class="sub">Банкетное и детское меню, горячие блюда, закуски и салаты — готовим сами, подаём красиво.</p>
+  </div>
+  <div class="strip" tabindex="0" aria-label="Блюда кухни «Виража», листайте в сторону">
+    <img src="images/dish-42-800.webp" alt="Рулет из птицы с картофельным пюре" loading="lazy">
+    <img src="images/dish-39-800.webp" alt="Шашлычок на шпажке с соусом" loading="lazy">
+    <img src="images/dish-41-800.webp" alt="Отбивная в хрустящей панировке с пюре" loading="lazy">
+    <img src="images/dish-40-800.webp" alt="Сельдь с картофелем, томатами и лимоном" loading="lazy">
+    <img src="images/dish-46-800.webp" alt="Мясное ассорти" loading="lazy">
+    <img src="images/dish-43-800.webp" alt="Канапе с овощами и зеленью" loading="lazy">
+    <img src="images/dish-48-800.webp" alt="Салат с брынзой и маслинами" loading="lazy">
+    <img src="images/dish-45-800.webp" alt="Мясные рулетики с черносливом" loading="lazy">
+    <img src="images/dish-50-800.webp" alt="Рыба с мятой и овощным пюре" loading="lazy">
+    <img src="images/dish-56-800.webp" alt="Летняя закуска с мятой" loading="lazy">
+    <img src="images/dish-59-800.webp" alt="Фруктовое ассорти с киви и ягодами" loading="lazy">
+    <img src="images/dish-60-800.webp" alt="Фруктовая тарелка с цитрусами" loading="lazy">
+    <img src="images/dish-63-800.webp" alt="Большое блюдо с закусками" loading="lazy">
+  </div>
+
+  <div class="wrap extra">
+    <article class="extra__item">
+      <img class="art art--icon" src="images/art/i-pie.svg" alt="" aria-hidden="true">
+      <h3>Пироги на заказ</h3>
+      <p>Свежие пироги с любой начинкой, пицца и выпечка — к празднику, на завтрак, обед или ужин, к чаепитию и на поминки.</p>
+      <p class="extra__tel">Заказ: <a href="tel:+79049319686">+7 904 931-96-86</a>, <a href="tel:+79514405808">+7 951 440-58-08</a></p>
+    </article>
+    <article class="extra__item">
+      <img class="art art--icon" src="images/art/i-catering.svg" alt="" aria-hidden="true">
+      <h3>Банкет на выезд</h3>
+      <p>Не хотите ехать в ресторан? Привезём готовые блюда и сервировку к вам домой или в офис — вкусно, горячо и без хлопот.</p>
+      <p class="extra__tel">Заказ: <a href="tel:+79049319686">+7 904 931-96-86</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- Сауна -->
+<section class="sauna" id="sauna">
+  <div class="wrap sauna__grid">
+    <div class="sauna__text">
+      <h2 class="h2">Сауна и тёплый бассейн</h2>
+      <p>Праздник можно продолжить на нашей территории: сауна с малиновым кварцитом, тёплый бассейн, мангальная зона и малый банкетный зал на 10–12 человек рядом.</p>
+      <p class="sauna__offer">При заказе 4 часов пятый — в подарок <span class="todo">[уточнить, действует ли акция]</span></p>
+      <a class="btn btn--gold" href="tel:+79000869089">Забронировать сауну</a>
+      <img loading="lazy" class="art art--venik" src="images/art/venik.svg" alt="" aria-hidden="true">
+      <p class="sauna__tel">+7 900 086-90-89, 2-09-08 <span class="todo">[уточнить актуальный номер]</span></p>
+    </div>
+    <div class="sauna__photos">
+      <img class="s1" src="images/pool-13-1600.webp" alt="Тёплый бассейн с панорамой гор на стене" loading="lazy">
+      <img class="s2" src="images/sauna-11-800.webp" alt="Парная сауны с печью" loading="lazy">
+      <img class="s3" src="images/pool-16-800.webp" alt="Бассейн и зона отдыха" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Рядом -->
+<section class="road">
+  <div class="wrap">
+    <img class="art art--road" src="images/art/road.svg" alt="" aria-hidden="true">
+    <h2 class="h2">«Вираж» — часть комплекса «УралТрансСервис»</h2>
+    <p class="sub">Удобно, если вы в дороге или приехали на машине.</p>
+    <ul class="road__list" role="list">
+      <li><img class="art art--icon" src="images/art/i-parking.svg" alt="" aria-hidden="true"><h3>Большая парковка</h3><p>Места хватит всем гостям праздника.</p></li>
+      <li><img class="art art--icon" src="images/art/i-tire.svg" alt="" aria-hidden="true"><h3>Шиномонтаж</h3><p>Запись по телефону <a href="tel:+73515020506">8 (35150) 2-05-06</a>.</p></li>
+      <li><img class="art art--icon" src="images/art/i-charge.svg" alt="" aria-hidden="true"><h3>Зарядка электромобилей</h3><p>Станция быстрой зарядки, установленная вместе с «РусГидро»: дозарядка около 10 минут, полная — около получаса.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Контакты -->
+<section class="kontakty" id="kontakty">
+  <div class="wrap kontakty__grid">
+    <div class="kontakty__text">
+      <h2 class="h2">Забронируйте дату</h2>
+      <p class="sub">Позвоните — расскажем о свободных датах, меню и оформлении зала.</p>
+      <a class="kontakty__phone" href="tel:+79049319686">+7 904 931-96-86</a>
+      <dl class="kontakty__dl">
+        <div><dt>Адрес</dt><dd>Челябинская обл., 1-й км подъезда к с. Миасское, комплекс «УралТрансСервис»</dd></div>
+        <div><dt>Часы работы</dt><dd><span class="todo">[уточнить у клиента]</span></dd></div>
+        <div><dt>Пироги и выпечка</dt><dd><a href="tel:+79514405808">+7 951 440-58-08</a></dd></div>
+      </dl>
+      <div class="kontakty__social">
+        <a class="btn btn--line" href="https://vk.ru/club118863847" target="_blank" rel="noopener">Мы во ВКонтакте</a>
+      </div>
+      <img class="art art--glasses" src="images/art/glasses.svg" alt="" aria-hidden="true">
+    </div>
+    <div class="kontakty__map">
+      <iframe title="Кафе «Вираж» на Яндекс Картах" src="https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B0%D1%84%D0%B5%20%D0%92%D0%B8%D1%80%D0%B0%D0%B6%20%D0%9C%D0%B8%D0%B0%D1%81%D1%81%D0%BA%D0%BE%D0%B5&amp;z=14" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <span class="foot__logo">Вираж</span>
+    <img class="art art--footsprig" src="images/art/sprig.svg" alt="" aria-hidden="true">
+    <p>Кафе-ресторан в Миасском. Комплекс «УралТрансСервис».</p>
+    <a href="tel:+79049319686">+7 904 931-96-86</a>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+79049319686">Позвонить в «Вираж»</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
